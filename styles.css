@@ -3,6 +3,7 @@
    --color-button-hover: rgb(64, 64, 64);
    --color-list1-element: cadetblue;
    --color-border: black;
+   --v-border: solid black 1px;
 }
 
 body{
@@ -83,5 +84,14 @@ body{
 }
 
 /*GALLERY FOR 3 MOST RECENT PROJECTS ON HOME SCREEN*/
-
+.recent-projects{
+    display: flex;
+    justify-content: space-between;
+    border: var(--v-border);
+}
+.slides{
+    border: var(--v-border);
+    margin: 5px;
+    padding: 5px;
+}
 
