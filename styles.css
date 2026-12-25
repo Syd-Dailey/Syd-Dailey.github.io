@@ -1,0 +1,87 @@
+:root{
+   --color-bg: gainsboro; 
+   --color-button-hover: rgb(64, 64, 64);
+   --color-list1-element: cadetblue;
+   --color-border: black;
+}
+
+body{
+    margin: 1%;
+    padding: 0%;
+    background-color: var(--color-bg);
+}
+
+/*NAVIGATION BAR*/
+#navigation-bar {
+    position: sticky;
+    top: 0%;
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+}
+#navigation-bar div{
+    width: 30%;
+}
+#navigation-bar ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 70%;
+}
+#navigation-bar li{
+    width: 22%;
+    border-radius: 1em;
+    transition: background-color 0.3s ease, transform 0.3s;
+}
+#navigation-bar a{
+    text-decoration: none;
+    display: block;
+    color: black;
+    text-align: center;
+    transition: color 0.3s ease, transform 0.3s;
+}
+#navigation-bar li:hover{
+    background-color:var(--color-button-hover);
+}
+#navigation-bar a:hover{
+    color: white;
+}
+
+/*HOME ABOUT ME SECTION*/
+#introduction {
+    /*maybe bg image will be here*/
+    border: 1px solid var(--color-border);
+    margin-top: 5px;
+    padding-top: 20%;
+}
+#introduction h1{
+    text-align: center;
+}
+#introduction h3{
+    text-align: center;
+}
+
+/*LISTS FOR SKILLS ON HOMEPAGE AND OTHER PLACES*/
+.list-form1{
+    margin-top: 1%;
+    list-style-type: none;
+    display: grid;
+    gap: 16px; /* space between items */
+    /* At least 240px wide, max 1fr (fills remaining space) */
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    border: 1px solid var(--color-border);
+    padding: 6px;
+}
+.list-form1 li{
+    padding: 2px;
+    border-radius: 3em;
+    text-align: center;
+    background-color: var(--color-list1-element);
+}
+
+/*GALLERY FOR 3 MOST RECENT PROJECTS ON HOME SCREEN*/
+
+
